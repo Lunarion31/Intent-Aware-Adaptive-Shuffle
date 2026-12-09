@@ -1,8 +1,12 @@
-# Weighted Shuffle Algorithm: Technical Specification
+# Intent-Aware Adaptive Shuffle (IAAS)
 
 Reference implementation: `shuffle.py` (Python 3, standard library only).
 
 ## 1. Overview
+
+Intent-Aware Adaptive Shuffle (IAAS) is a stateful music queue generation algorithm that combines weighted random sampling without replacement, time-dependent playback penalties, repetition suppression, and intent-sensitive queue rejection.
+
+Unlike conventional shuffle, IAAS distinguishes between initiating a listening session and requesting a new queue during active playback. It adapts to listening fatigue using behavioral signals alone, without requiring content analysis, external metadata, or machine learning.
 
 The shuffler builds weighted random queues that push recently and heavily played songs down without ever removing them for good. All randomness comes from `random.SystemRandom`, which is backed by `os.urandom`.
 
