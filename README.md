@@ -1,6 +1,6 @@
 # Intent-Aware Adaptive Shuffle (IAAS)
 
-Reference implementation: `shuffle.py` (Python 3, standard library only).
+Reference implementation: `shuffler.py` (Python 3, standard library only).
 
 ## 1. Overview
 
