@@ -239,3 +239,7 @@ This is fine for personal libraries in the tens of thousands of songs. For much 
 - **Clock changes.** Timestamps are wall-clock epoch seconds. A device clock jumping backwards makes `seconds_since_last_play` negative, which is clamped to 0 (the song counts as just played). Clock jumps forward make everything look old.
 - **Concurrency.** `Shuffler` is not thread-safe. Call it from one thread, or wrap it in a lock.
 - **Tuning order.** Adjust `k` first (overall feel), then `half_life` (how quickly favorites return), then the blacklist shares. The other parameters rarely need changing.
+
+## License
+
+Copyright (C) 2026 Lunarion31. Licensed under the GNU GPL v3.0. See [LICENSE](LICENSE).
